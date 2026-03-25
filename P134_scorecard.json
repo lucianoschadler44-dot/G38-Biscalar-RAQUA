@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-03-24T20:48:35.760760",
+  "scores": {
+    "lagrangiana": 6.5,
+    "galaxias": 7.5,
+    "clusters": 0.0,
+    "cmb": 7.5,
+    "global": 5.75
+  },
+  "key_numbers": {
+    "chi2_pt_mcmc": 4.92,
+    "chi2_pt_d3": 5.02,
+    "chi2_pt_mond": 7.683,
+    "cluster_deficit": 1.87,
+    "mond_cluster_deficit": 1.63,
+    "dm_residual_biscalar": 0.46,
+    "dm_residual_mond": 0.38,
+    "cmb_deviation": 1e-08,
+    "n_galaxies": 166,
+    "n_clusters": 12
+  }
+}
